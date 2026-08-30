@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<!-- Indica al navegador que estamos usando la última versión estándar de HTML (HTML5) -->
+<html lang="es">
+
+<head>
+  <!-- Configuración de caracteres para soportar tildes, 'ñ' y emojis correctamente -->
+  <meta charset="UTF-8">
+
+  <!-- Hace que el diseño sea responsive, adaptándose a pantallas de móviles, tablets y PCs -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- El título que aparece arriba en la pestaña del navegador -->
+  <title>FashionStyles</title>
+
+  <!-- Enlace al archivo CSS externo donde están los estilos y la magia visual -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ========================================== -->
+  <!-- NAVEGACIÓN Y CABECERA (HEADER)             -->
+  <!-- ========================================== -->
+  <header class="header">
+    <div class="container header-container">
+
+      <!-- Logotipo de la marca con un span para darle un estilo de color distinto a "STYLE" -->
+      <a href="#" class="logo">FASHION<span>STYLES</span></a>
+
+      <!-- Menú principal de navegación con enlaces a secciones internas (#) -->
+      <nav class="nav" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link">Inicio</a></li>
+          <li><a href="#productos" class="nav-link">Productos</a></li>
+          <li><a href="#beneficios" class="nav-link">Sobre Nosotros</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botones de acción rápida: Carrito y Menú Hamburguesa para móviles -->
+      <div class="header-actions">
+
+        <!-- Botón del carrito con un icono SVG vectorizado y un contador dinámico -->
+        <button class="cart-btn" id="cart-btn" aria-label="Carrito de compras">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <!-- Badge numérico que cambiará desde JavaScript al añadir prendas -->
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <!-- Botón de 3 líneas (hamburguesa) para desplegar el menú en dispositivos móviles -->
+        <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================== -->
+  <!-- CONTENIDO PRINCIPAL DE LA PÁGINA (MAIN)    -->
+  <!-- ========================================== -->
+  <main>
+
+    <!-- 1. SECCIÓN HERO (Portada principal de alto impacto) -->
+    <section id="hero" class="hero">
+      <!-- Capa de oscurecimiento sobre la imagen de fondo para mejorar la lectura del texto -->
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <span class="hero-subtitle">Nueva Colección 2026</span>
+        <h1 class="hero-title">Redefine tu estilo urbano con elegancia</h1>
+        <p class="hero-description">Prendas de alta calidad diseñadas para destacar en la ciudad. Descubre el equilibrio
+          perfecto entre comodidad y vanguardia.</p>
+
+        <!-- Call to Action (CTA) principal que desplaza hacia los productos -->
+        <a href="#productos" class="btn btn-primary">Ver Colección</a>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE PRODUCTOS DINÁMICA -->
+    <section id="productos" class="section container">
+      <div class="section-title-wrap">
+        <h2 class="section-title">Productos Destacados</h2>
+        <p class="section-subtitle">Explora las piezas clave de la temporada</p>
+      </div>
+
+      <!-- Filtros de Categoría -->
+      <div class="category-filters">
+        <button class="filter-btn active" data-category="todos">Todos</button>
+        <button class="filter-btn" data-category="Chaquetas">Chaquetas</button>
+        <button class="filter-btn" data-category="Camisetas">Camisetas</button>
+        <button class="filter-btn" data-category="Pantalones">Pantalones</button>
+        <button class="filter-btn" data-category="Sudaderas">Sudaderas</button>
+      </div>
+
+      <!-- Rejilla contenedora dinámica -->
+      <div class="products-grid" id="dynamic-products-grid">
+        <!-- Las tarjetas se generarán aquí con JavaScript -->
+      </div>
+
+      <!-- Botón Cargar Más -->
+      <div class="load-more-container">
+        <button id="load-more-btn" class="btn btn-primary">Ver más fotos</button>
+      </div>
+    </section>
+
+    <!-- 3. SECCIÓN DE BENEFICIOS Y PROPUESTA DE VALOR -->
+    <section id="beneficios" class="section benefits-section">
+      <div class="container">
+        <div class="benefits-grid">
+
+          <div class="benefit-card">
+            <div class="benefit-icon">🚚</div>
+            <h3>Envíos Nacionales</h3>
+            <p>Entrega rápida y segura a cualquier ciudad del país en 24-48 horas.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">✨</div>
+            <h3>Calidad Garantizada</h3>
+            <p>Materiales premium seleccionados con altos estándares de durabilidad.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">🔄</div>
+            <h3>Cambios Sin Costo</h3>
+            <p>30 días de garantía para devoluciones o cambios de talla sin costo extra.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECCIÓN NEWSLETTER (Suscripción y captura de leads) -->
+    <section id="newsletter" class="section container">
+      <div class="newsletter-card">
+        <h2>Únete al Urban Club</h2>
+        <p>Suscríbete para recibir ofertas exclusivas, acceso anticipado a nuevas colecciones y un 10% OFF en tu primera
+          compra.</p>
+
+        <!-- Formulario con 'novalidate' para manejar la validación manualmente vía JavaScript -->
+        <form id="newsletter-form" class="newsletter-form" novalidate>
+          <div class="form-group">
+            <input type="email" id="newsletter-email" placeholder="Ingresa tu correo electrónico" required>
+            <button type="submit" class="btn btn-primary">Suscribirse</button>
+          </div>
+          <!-- Mensaje dinámico de éxito o error gestionado desde JS -->
+          <p id="newsletter-message" class="form-message"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- PIE DE PÁGINA (FOOTER)                     -->
+  <!-- ========================================== -->
+  <footer id="contacto" class="footer">
+    <div class="container footer-grid">
+
+      <!-- Columna 1: Breve descripción de la tienda -->
+      <div class="footer-col">
+        <a href="#" class="logo footer-logo">FASHION<span>STYLES</span></a>
+        <p>Boutique de ropa urbana dedicada a ofrecer prendas modernas con diseño contemporáneo y atemporal.</p>
+      </div>
+
+      <!-- Columna 2: Navegación secundaria -->
+      <div class="footer-col">
+        <h4>Enlaces Rápidos</h4>
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#productos">Colección</a></li>
+          <li><a href="#beneficios">Ventajas</a></li>
+          <li><a href="#newsletter">Comunidad</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: Información de contacto -->
+      <div class="footer-col">
+        <h4>Ubicación & Contacto</h4>
+        <p>📍 Calle Principal #123, Zona Rosa</p>
+        <p>📞 +57 (601) 555-0199</p>
+        <p>✉️ contacto@fashionstyles.com</p>
+      </div>
+
+      <!-- Columna 4: Redes sociales -->
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright de la boutique -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 Boutique Fashion Styles. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ✋ NUEVO: Estructura HTML para el Modal del Carrito de Compras -->
+  <div class="cart-modal-overlay" id="cart-modal">
+    <div class="cart-modal-content">
+      <div class="cart-modal-header">
+        <h3>Tu Carrito de Compras</h3>
+        <button class="cart-close-btn" id="cart-close-btn">&times;</button>
+      </div>
+
+      <!-- Contenedor dinámico de los productos añadidos -->
+      <div class="cart-items-container" id="cart-items-container">
+        <p class="cart-empty-msg">Tu carrito está vacío</p>
+      </div>
+
+      <div class="cart-modal-footer">
+        <div class="cart-total-section">
+          <span>Total a Pagar:</span>
+          <span id="cart-total-amount">$0.00</span>
+        </div>
+        <div class="cart-modal-actions">
+          <button class="btn btn-secondary" id="continue-shopping-btn">Seguir comprando</button>
+          <button class="btn btn-primary" id="whatsapp-checkout-btn">Enviar a WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script JS externo para interacción (carrito, menú móvil, newsletter) -->
+  <script src="script.js"></script>
+</body>
+
+</html>

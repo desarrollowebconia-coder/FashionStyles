@@ -1,0 +1,36 @@
+
+// -- PARA EL CARRITO DE COMPRAS ////
+
+Necesito que me agregue a esta sección de la tarjeta de las imágenes la accion para que cuando de un clic en el botón de agregar al carrito me vaya mostrando en el carrito de compras cuantos productos llevo y cuando de un clic en el carro de compras me muestre las características de los productos y muestre un cuadro para aumentar la cantidad o disminuir con su valor y total también que me deje eliminar productos y abajo que tenga dos botones uno que diga seguir comprando que lo lleve de nuevo a la pagina sin eliminar los productos que ya tenga seleccionados y el otro que diga enviar a whatsap y cree un mensaje del pedido con el nombre del local fashion styles y con los productos que tenga y me envia a mi numero de whatsapp 3002311877. Como puedo hacer para que funcione de esta manera, brindame todo el codigo completo para que funcione todo y quede perfecto , dame con las manitos para identificar donde estas agregando el nuevo codigo y si es una funcion nueva o estas modificando una que ya exista en los archivos.
+
+// -- SELECCIONAR TODO EL CODIGO ////
+
+CTRL + A
+
+/////////////////////////////////
+
+// -- COPIAR ////
+
+CTRL + C
+
+/////////////////////////////////
+
+
+// -- PEGAR ////
+
+CTRL + V
+
+/////////////////////////////////
+
+// -- ORGANIZAR EL COIDGO ////
+
+ALT + SHIFT + F
+
+/////////////////////////////////
+
+
+// -- COMENTAR EL COIDGO ////
+
+CTRL + K + C
+
+/////////////////////////////////
